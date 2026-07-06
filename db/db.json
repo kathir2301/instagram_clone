@@ -1,0 +1,207 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "location": "New York, USA",
+      "image": "https://picsum.photos/id/1015/600/600",
+      "caption": "Enjoying the beautiful sunset 🌅",
+      "likes": 1254,
+      "comments": 89,
+      "timestamp": "2h ago",
+      "repost": 5,
+      "isLiked": false
+    },
+    {
+      "id": 2,
+      "username": "emma_watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5",
+      "location": "London, UK",
+      "image": "https://picsum.photos/id/1025/600/600",
+      "caption": "Weekend vibes 🐶❤️",
+      "likes": 2387,
+      "comments": 143,
+      "timestamp": "4h ago",
+      "repost": 4,
+      "isLiked": true
+    },
+    {
+      "id": 3,
+      "username": "alex_smith",
+      "profilePic": "https://i.pravatar.cc/150?img=8",
+      "location": "Paris, France",
+      "image": "https://picsum.photos/id/1035/600/600",
+      "caption": "Coffee and coding ☕💻",
+      "likes": 987,
+      "comments": 56,
+      "timestamp": "6h ago",
+      "repost": 8,
+      "isLiked": false
+    },
+    {
+      "id": 4,
+      "username": "travel_girl",
+      "profilePic": "https://i.pravatar.cc/150?img=15",
+      "location": "Bali, Indonesia",
+      "image": "https://picsum.photos/id/1043/600/600",
+      "caption": "Paradise found 🌴",
+      "likes": 5401,
+      "comments": 320,
+      "timestamp": "8h ago",
+      "repost": 6,
+      "isLiked": true
+    },
+    {
+      "id": 5,
+      "username": "fitness_pro",
+      "profilePic": "https://i.pravatar.cc/150?img=12",
+      "location": "Los Angeles, USA",
+      "image": "https://picsum.photos/id/1052/600/600",
+      "caption": "Never skip leg day 💪",
+      "likes": 2145,
+      "comments": 112,
+      "timestamp": "10h ago",
+      "repost": 5,
+      "isLiked": false
+    },
+    {
+      "id": 6,
+      "username": "foodlover",
+      "profilePic": "https://i.pravatar.cc/150?img=22",
+      "location": "Tokyo, Japan",
+      "image": "https://picsum.photos/id/1060/600/600",
+      "caption": "Best sushi ever 🍣",
+      "likes": 3780,
+      "comments": 201,
+      "timestamp": "12h ago",
+      "repost": 2,
+      "isLiked": false
+    },
+    {
+      "id": 7,
+      "username": "nature_clicks",
+      "profilePic": "https://i.pravatar.cc/150?img=28",
+      "location": "Swiss Alps",
+      "image": "https://picsum.photos/id/1074/600/600",
+      "caption": "Nature heals everything 🌲",
+      "likes": 4812,
+      "comments": 289,
+      "timestamp": "1d ago",
+      "repost": 10,
+      "isLiked": true
+    },
+    {
+      "id": 8,
+      "username": "tech_geek",
+      "profilePic": "https://i.pravatar.cc/150?img=35",
+      "location": "San Francisco, USA",
+      "image": "https://picsum.photos/id/1080/600/600",
+      "caption": "New setup complete 🚀",
+      "likes": 1678,
+      "comments": 75,
+      "timestamp": "1d ago",
+      "repost": 101,
+      "isLiked": false
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "john_doe",
+    "profilePic": "https://i.pravatar.cc/150?img=1"
+  },
+  "suggestions": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": 2,
+      "username": "emma_watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5"
+    },
+    {
+      "id": 3,
+      "username": "alex_smith",
+      "profilePic": "https://i.pravatar.cc/150?img=8"
+    },
+    {
+      "id": 4,
+      "username": "travel_girl",
+      "profilePic": "https://i.pravatar.cc/150?img=15"
+    }
+  ],
+  "story": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "storyImage": "https://picsum.photos/id/1011/500/800",
+      "isViewed": false
+    },
+    {
+      "id": 2,
+      "username": "emma_watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5",
+      "storyImage": "https://picsum.photos/id/1012/500/800",
+      "isViewed": false
+    },
+    {
+      "id": 3,
+      "username": "alex_smith",
+      "profilePic": "https://i.pravatar.cc/150?img=8",
+      "storyImage": "https://picsum.photos/id/1013/500/800",
+      "isViewed": true
+    },
+    {
+      "id": 4,
+      "username": "travel_girl",
+      "profilePic": "https://i.pravatar.cc/150?img=15",
+      "storyImage": "https://picsum.photos/id/1014/500/800",
+      "isViewed": false
+    },
+    {
+      "id": 5,
+      "username": "fitness_pro",
+      "profilePic": "https://i.pravatar.cc/150?img=12",
+      "storyImage": "https://picsum.photos/id/1015/500/800",
+      "isViewed": true
+    },
+    {
+      "id": 6,
+      "username": "foodlover",
+      "profilePic": "https://i.pravatar.cc/150?img=22",
+      "storyImage": "https://picsum.photos/id/1016/500/800",
+      "isViewed": false
+    },
+    {
+      "id": 7,
+      "username": "nature_clicks",
+      "profilePic": "https://i.pravatar.cc/150?img=28",
+      "storyImage": "https://picsum.photos/id/1018/500/800",
+      "isViewed": false
+    },
+    {
+      "id": 8,
+      "username": "tech_geek",
+      "profilePic": "https://i.pravatar.cc/150?img=35",
+      "storyImage": "https://picsum.photos/id/1020/500/800",
+      "isViewed": true
+    },
+    {
+      "id": 9,
+      "username": "photography",
+      "profilePic": "https://i.pravatar.cc/150?img=41",
+      "storyImage": "https://picsum.photos/id/1024/500/800",
+      "isViewed": false
+    },
+    {
+      "id": 10,
+      "username": "music_vibes",
+      "profilePic": "https://i.pravatar.cc/150?img=50",
+      "storyImage": "https://picsum.photos/id/1031/500/800",
+      "isViewed": false
+    }
+  ]
+}
